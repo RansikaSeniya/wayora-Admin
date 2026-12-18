@@ -19,9 +19,9 @@ const jakarta = Plus_Jakarta_Sans({
 });
 
 export const metadata: Metadata = {
-  title: "Wayora Admin — Pet Nutrition Operations Dashboard",
+  title: "Wayora Admin — Pet Nutrition Operations",
   description:
-    "Manage Wayora orders, cold-chain deliveries, recipes, meal plans, pet parents, reviews, and customer inquiries.",
+    "Manage Wayora orders, recipes, meal plans, pet parents, reviews, and customer inquiries.",
 };
 
 export default function RootLayout({
@@ -31,7 +31,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en" className={`${outfit.variable} ${jakarta.variable}`}>
-      <body className="min-h-screen bg-[#F5F3EE] text-[#1A1A1A] font-sans antialiased selection:bg-[#E76F51] selection:text-white">
+      <body className="min-h-screen bg-[#FFF4F8] text-[#2A1621] font-sans antialiased selection:bg-[#E8457A] selection:text-white">
         <AdminDataProvider>
           <AdminShell>{children}</AdminShell>
         </AdminDataProvider>

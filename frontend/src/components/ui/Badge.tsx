@@ -11,13 +11,13 @@ type BadgeVariant =
   | "dark";
 
 const VARIANT_CLASSES: Record<BadgeVariant, string> = {
-  neutral: "bg-[#ECE9E2] text-[#3F3A36] border-[#DFDBD2]",
-  coral: "bg-[#FFF1EC] text-[#C85334] border-[#F9D0C2]",
+  neutral: "bg-[#FFF0F5] text-[#5B4756] border-[#F7D4E3]",
+  coral: "bg-[#FFE4EE] text-[#C82A62] border-[#F9BDD3]",
   emerald: "bg-emerald-50 text-emerald-700 border-emerald-200",
   amber: "bg-amber-50 text-amber-800 border-amber-200",
   sky: "bg-sky-50 text-sky-700 border-sky-200",
   rose: "bg-rose-50 text-rose-700 border-rose-200",
-  dark: "bg-[#1A1A1A] text-[#F7F4EE] border-[#1A1A1A]",
+  dark: "bg-[#2A1621] text-[#FFF6C5] border-[#2A1621]",
 };
 
 export function Badge({
